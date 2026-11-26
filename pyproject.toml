@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgraph-agentic-workflow-demo"
+version = "0.1.0"
+description = "Multi-agent LangGraph workflow: supervisor routing, BM25 RAG, tool-calling agent, critic loop, human-in-the-loop and checkpointing."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "mafzalkalwardev" }]
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph>=1.0",
+  "langchain-core>=1.0",
+  "langgraph-checkpoint-sqlite>=3.0",
+  "rank-bm25>=0.2.2",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+openai = ["langchain-openai>=1.0"]
+ollama = ["langchain-ollama>=1.0"]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.5"]
+
+[tool.setuptools]
+packages = ["demo"]
+
+[tool.setuptools.package-data]
+demo = ["docs/*.md", "data_lookup.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

@@ -1,0 +1,11 @@
+{
+  "_note": "Fictional sample reference data used by the offline lookup tool.",
+  "starter_monthly_price_usd": 0,
+  "pro_monthly_price_usd": 29,
+  "pro_annual_price_usd": 290,
+  "business_monthly_price_usd": 99,
+  "business_annual_price_usd": 990,
+  "pro_rate_limit_per_minute": 600,
+  "business_rate_limit_per_minute": 3000,
+  "starter_rate_limit_per_minute": 60
+}
