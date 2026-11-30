@@ -2,6 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24689164.svg)](https://doi.org/10.5281/zenodo.24689164)
 
 A compact, production-style **multi-agent workflow built on LangGraph's `StateGraph`**. A supervisor routes each
 question either to a **RAG retriever** or to a **tool-calling agent**; a **writer** drafts a cited answer; a
