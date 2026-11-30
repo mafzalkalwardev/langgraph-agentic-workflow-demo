@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the preprint below."
+title: "langgraph-agentic-workflow-demo"
+type: software
+authors:
+  - family-names: "Kalwar"
+    given-names: "Muhammad Afzal"
+    orcid: "https://orcid.org/0009-0002-1636-9120"
+    affiliation: "INDUS Web Agency"
+repository-code: "https://github.com/mafzalkalwardev/langgraph-agentic-workflow-demo"
+license: MIT
+version: "0.1.0"
+date-released: "2026-11-30"  # date the Zenodo preprint was issued
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24689164"
+    description: "Zenodo preprint"
+preferred-citation:
+  type: article
+  title: "Testing Agentic LLM Workflows Without a Model: A Deterministic Mock-LLM Reference Implementation of a LangGraph Supervisor, RAG, Tool and Critic Graph"
+  authors:
+    - family-names: "Kalwar"
+      given-names: "Muhammad Afzal"
+      orcid: "https://orcid.org/0009-0002-1636-9120"
+      affiliation: "INDUS Web Agency"
+  doi: "10.5281/zenodo.24689164"
+  url: "https://doi.org/10.5281/zenodo.24689164"
+  publisher:
+    name: "Zenodo"
+  year: 2026
+  license: CC-BY-4.0
+  repository-code: "https://github.com/mafzalkalwardev/langgraph-agentic-workflow-demo"
